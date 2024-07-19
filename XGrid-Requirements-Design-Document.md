@@ -13,7 +13,7 @@ As a developer, I need a DataGrid component that allows me to display and manage
 ![Captura de Pantalla 2024-07-11 a la(s) 10 29 59 a  m](https://github.com/user-attachments/assets/2120beb3-d251-48e9-a69a-1693214c249e)
 ![Captura de Pantalla 2024-07-11 a la(s) 10 30 24 a  m](https://github.com/user-attachments/assets/f6315295-4282-4b77-b391-750a5d0c739d)
 
-## **Pagination
+## Pagination
   Pagination allows data to be divided into pages, facilitating navigation and improving performance when loading large datasets. Below is a basic  
   implementation for pagination:
 
