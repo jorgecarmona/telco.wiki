@@ -1,5 +1,5 @@
 # Problem Statement
-As a developer, I need a DataGrid component that allows me to display and manage tabular data effectively. It supports various functionalities such as sorting, filtering and pagination to handle diverse data manipulation needs. The DataGrid component provides a flexible and user-friendly interface, making it easy for users to view and interact with large datasets within the application.
+As a developer, I need a Data Grid component that allows me to display and manage tabular data effectively. It supports various functionalities such as sorting, filtering and pagination to handle diverse data manipulation needs. The DataGrid component provides a flexible and user-friendly interface, making it easy for users to view and interact with large datasets within the application.
 
 ### Design
 ## **Sorting**
